@@ -1,0 +1,362 @@
+[
+  {
+    "market": "APMC Pune Market",
+    "district": "Pune",
+    "crop": "Maize (Corn)",
+    "pricePerQuintal": 2180
+  },
+  {
+    "market": "APMC Pune Market",
+    "district": "Pune",
+    "crop": "Bajra (Pearl Millet)",
+    "pricePerQuintal": 2500
+  },
+  {
+    "market": "APMC Pune Market",
+    "district": "Pune",
+    "crop": "Wheat (Lokwan)",
+    "pricePerQuintal": 2480
+  },
+  {
+    "market": "APMC Pune Market",
+    "district": "Pune",
+    "crop": "Jowar (Sorghum)",
+    "pricePerQuintal": 3150
+  },
+  {
+    "market": "APMC Pune Market",
+    "district": "Pune",
+    "crop": "Onion",
+    "pricePerQuintal": 1850
+  },
+  {
+    "market": "APMC Solapur Market",
+    "district": "Solapur",
+    "crop": "Maize (Corn)",
+    "pricePerQuintal": 2120
+  },
+  {
+    "market": "APMC Solapur Market",
+    "district": "Solapur",
+    "crop": "Jowar (Sorghum)",
+    "pricePerQuintal": 3200
+  },
+  {
+    "market": "APMC Solapur Market",
+    "district": "Solapur",
+    "crop": "Bajra (Pearl Millet)",
+    "pricePerQuintal": 2520
+  },
+  {
+    "market": "APMC Solapur Market",
+    "district": "Solapur",
+    "crop": "Gram (Chana)",
+    "pricePerQuintal": 5350
+  },
+  {
+    "market": "APMC Solapur Market",
+    "district": "Solapur",
+    "crop": "Soybean",
+    "pricePerQuintal": 4550
+  },
+  {
+    "market": "APMC Latur Market",
+    "district": "Latur",
+    "crop": "Maize (Corn)",
+    "pricePerQuintal": 2150
+  },
+  {
+    "market": "APMC Latur Market",
+    "district": "Latur",
+    "crop": "Soybean",
+    "pricePerQuintal": 4600
+  },
+  {
+    "market": "APMC Latur Market",
+    "district": "Latur",
+    "crop": "Tur (Pigeon Pea)",
+    "pricePerQuintal": 7150
+  },
+  {
+    "market": "APMC Latur Market",
+    "district": "Latur",
+    "crop": "Gram (Chana)",
+    "pricePerQuintal": 5400
+  },
+  {
+    "market": "APMC Latur Market",
+    "district": "Latur",
+    "crop": "Wheat (Lokwan)",
+    "pricePerQuintal": 2450
+  },
+  {
+    "market": "APMC Nashik Market",
+    "district": "Nashik",
+    "crop": "Maize (Corn)",
+    "pricePerQuintal": 2100
+  },
+  {
+    "market": "APMC Nashik Market",
+    "district": "Nashik",
+    "crop": "Onion",
+    "pricePerQuintal": 1800
+  },
+  {
+    "market": "APMC Nashik Market",
+    "district": "Nashik",
+    "crop": "Wheat (Lokwan)",
+    "pricePerQuintal": 2420
+  },
+  {
+    "market": "APMC Nashik Market",
+    "district": "Nashik",
+    "crop": "Bajra (Pearl Millet)",
+    "pricePerQuintal": 2480
+  },
+  {
+    "market": "APMC Nashik Market",
+    "district": "Nashik",
+    "crop": "Soybean",
+    "pricePerQuintal": 4520
+  },
+  {
+    "market": "APMC Nagpur Market",
+    "district": "Nagpur",
+    "crop": "Maize (Corn)",
+    "pricePerQuintal": 2140
+  },
+  {
+    "market": "APMC Nagpur Market",
+    "district": "Nagpur",
+    "crop": "Paddy (Rice)",
+    "pricePerQuintal": 2850
+  },
+  {
+    "market": "APMC Nagpur Market",
+    "district": "Nagpur",
+    "crop": "Tur (Pigeon Pea)",
+    "pricePerQuintal": 7100
+  },
+  {
+    "market": "APMC Nagpur Market",
+    "district": "Nagpur",
+    "crop": "Soybean",
+    "pricePerQuintal": 4580
+  },
+  {
+    "market": "APMC Nagpur Market",
+    "district": "Nagpur",
+    "crop": "Gram (Chana)",
+    "pricePerQuintal": 5380
+  },
+  {
+    "market": "APMC Akola Market",
+    "district": "Akola",
+    "crop": "Maize (Corn)",
+    "pricePerQuintal": 2130
+  },
+  {
+    "market": "APMC Akola Market",
+    "district": "Akola",
+    "crop": "Tur (Pigeon Pea)",
+    "pricePerQuintal": 7100
+  },
+  {
+    "market": "APMC Akola Market",
+    "district": "Akola",
+    "crop": "Soybean",
+    "pricePerQuintal": 4590
+  },
+  {
+    "market": "APMC Akola Market",
+    "district": "Akola",
+    "crop": "Gram (Chana)",
+    "pricePerQuintal": 5420
+  },
+  {
+    "market": "APMC Akola Market",
+    "district": "Akola",
+    "crop": "Wheat (Lokwan)",
+    "pricePerQuintal": 2440
+  },
+  {
+    "market": "APMC Mumbai Market (Vashi)",
+    "district": "Mumbai",
+    "crop": "Maize (Corn)",
+    "pricePerQuintal": 2220
+  },
+  {
+    "market": "APMC Mumbai Market (Vashi)",
+    "district": "Mumbai",
+    "crop": "Wheat (Lokwan)",
+    "pricePerQuintal": 2550
+  },
+  {
+    "market": "APMC Mumbai Market (Vashi)",
+    "district": "Mumbai",
+    "crop": "Onion",
+    "pricePerQuintal": 1950
+  },
+  {
+    "market": "APMC Mumbai Market (Vashi)",
+    "district": "Mumbai",
+    "crop": "Potato",
+    "pricePerQuintal": 1750
+  },
+  {
+    "market": "APMC Mumbai Market (Vashi)",
+    "district": "Mumbai",
+    "crop": "Sugar",
+    "pricePerQuintal": 3800
+  },
+  {
+    "market": "APMC Kolhapur Market",
+    "district": "Kolhapur",
+    "crop": "Maize (Corn)",
+    "pricePerQuintal": 2160
+  },
+  {
+    "market": "APMC Kolhapur Market",
+    "district": "Kolhapur",
+    "crop": "Jaggery (Gur)",
+    "pricePerQuintal": 4100
+  },
+  {
+    "market": "APMC Kolhapur Market",
+    "district": "Kolhapur",
+    "crop": "Soybean",
+    "pricePerQuintal": 4560
+  },
+  {
+    "market": "APMC Kolhapur Market",
+    "district": "Kolhapur",
+    "crop": "Turmeric",
+    "pricePerQuintal": 12500
+  },
+  {
+    "market": "APMC Kolhapur Market",
+    "district": "Kolhapur",
+    "crop": "Rice (Indrayani)",
+    "pricePerQuintal": 3600
+  },
+  {
+    "market": "APMC Aurangabad Market",
+    "district": "Aurangabad",
+    "crop": "Maize (Corn)",
+    "pricePerQuintal": 2110
+  },
+  {
+    "market": "APMC Aurangabad Market",
+    "district": "Aurangabad",
+    "crop": "Bajra (Pearl Millet)",
+    "pricePerQuintal": 2490
+  },
+  {
+    "market": "APMC Aurangabad Market",
+    "district": "Aurangabad",
+    "crop": "Cotton",
+    "pricePerQuintal": 7200
+  },
+  {
+    "market": "APMC Aurangabad Market",
+    "district": "Aurangabad",
+    "crop": "Wheat",
+    "pricePerQuintal": 2430
+  },
+  {
+    "market": "APMC Aurangabad Market",
+    "district": "Aurangabad",
+    "crop": "Gram (Chana)",
+    "pricePerQuintal": 5360
+  },
+  {
+    "market": "APMC Amravati Market",
+    "district": "Amravati",
+    "crop": "Maize (Corn)",
+    "pricePerQuintal": 2125
+  },
+  {
+    "market": "APMC Amravati Market",
+    "district": "Amravati",
+    "crop": "Cotton",
+    "pricePerQuintal": 7150
+  },
+  {
+    "market": "APMC Amravati Market",
+    "district": "Amravati",
+    "crop": "Soybean",
+    "pricePerQuintal": 4570
+  },
+  {
+    "market": "APMC Amravati Market",
+    "district": "Amravati",
+    "crop": "Tur (Pigeon Pea)",
+    "pricePerQuintal": 7120
+  },
+  {
+    "market": "APMC Amravati Market",
+    "district": "Amravati",
+    "crop": "Gram (Chana)",
+    "pricePerQuintal": 5390
+  },
+  {
+    "market": "APMC Jalgaon Market",
+    "district": "Jalgaon",
+    "crop": "Maize (Corn)",
+    "pricePerQuintal": 2090
+  },
+  {
+    "market": "APMC Jalgaon Market",
+    "district": "Jalgaon",
+    "crop": "Banana",
+    "pricePerQuintal": 1200
+  },
+  {
+    "market": "APMC Jalgaon Market",
+    "district": "Jalgaon",
+    "crop": "Wheat",
+    "pricePerQuintal": 2410
+  },
+  {
+    "market": "APMC Jalgaon Market",
+    "district": "Jalgaon",
+    "crop": "Bajra",
+    "pricePerQuintal": 2460
+  },
+  {
+    "market": "APMC Jalgaon Market",
+    "district": "Jalgaon",
+    "crop": "Cotton",
+    "pricePerQuintal": 7180
+  },
+  {
+    "market": "APMC Nanded Market",
+    "district": "Nanded",
+    "crop": "Maize (Corn)",
+    "pricePerQuintal": 2115
+  },
+  {
+    "market": "APMC Nanded Market",
+    "district": "Nanded",
+    "crop": "Jowar",
+    "pricePerQuintal": 3140
+  },
+  {
+    "market": "APMC Nanded Market",
+    "district": "Nanded",
+    "crop": "Soybean",
+    "pricePerQuintal": 4540
+  },
+  {
+    "market": "APMC Nanded Market",
+    "district": "Nanded",
+    "crop": "Tur (Pigeon Pea)",
+    "pricePerQuintal": 7080
+  },
+  {
+    "market": "APMC Nanded Market",
+    "district": "Nanded",
+    "crop": "Cotton",
+    "pricePerQuintal": 7120
+  }
+]
