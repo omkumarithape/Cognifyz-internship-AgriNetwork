@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriNetwork - Farmer to Market Linkage & Price Discovery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg" id="mainNav">
+        <div class="container nav-container">
+            <div class="nav-left">
+                <img src="assets/weblogo.jpg" alt="AgriNetwork Logo" class="brand-logo">
+                <a href="#/" class="logo">AgriNetwork</a>
+            </div>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#/" data-route="/">Home</a></li>
+                <li><a href="#/markets" data-route="/markets">Markets</a></li>
+                <li><a href="#/listings" data-route="/listings">Listings</a></li>
+                <li><a href="#/weather" data-route="/weather">Weather</a></li>
+                <li><a href="#/about" data-route="/about">About Us</a></li>
+            </ul>
+            <div class="nav-auth" id="navAuth"></div>
+        </div>
+    </nav>
+
+    <main id="app"></main>
+
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>AgriNetwork Portal</h3>
+                <p>Dedicated to bridging the gap between hardworking farmers and modern agricultural supply markets across India.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#/">Home</a></li>
+                    <li><a href="#/markets">Market Prices</a></li>
+                    <li><a href="#/listings">Produce Listings</a></li>
+                    <li><a href="#/weather">Weather Advisory</a></li>
+                    <li><a href="#/about">Platform Features</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Support & Helpline</h3>
+                <p>Kisan Support Toll-Free: 1800-AGRI-NETWORK</p>
+                <p>Email: support@agrinetwork.org</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AgriNetwork Platform. Connecting Farmers, Knowledge, and the Future of Agriculture.</p>
+        </div>
+    </footer>
+
+    <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/content.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/validators.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth-service.js"></script>
+    <script src="js/market-source.js"></script>
+    <script src="js/pages.js"></script>
+    <script src="js/markets.js"></script>
+    <script src="js/auth-forms.js"></script>
+    <script src="js/listings.js"></script>
+    <script src="js/listing-policy.js"></script>
+    <script src="js/social-auth.js"></script>
+    <script src="js/weather.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
